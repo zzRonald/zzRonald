@@ -1,83 +1,146 @@
-<h3 align="center"> Olá, eu sou o Ronald</h3>
+<h1 align="center">Hi, I'm Ronald Carvalho</h1>
 
-<h4 align="center">
-Desenvolvedor FullStack na 
-<a href="https://onium.com.br/" target="_blank">ONIUM Tecnologia e Sistemas</a>
-</h4>
+<h3 align="center">.NET Developer | Backend Engineering | Software Architecture</h3>
 
 <p align="center">
-Atuo no core técnico da <strong><a href="https://onium.com.br/" target="_blank">ONIUM</a></strong>, desenvolvendo soluções de alta criticidade para 
-<strong>multinacionais e grandes terminais logísticos</strong> (Containers e Commodities). 
-Meu foco está em projetar arquiteturas <strong>escaláveis e seguras</strong> que sustentam operações de 
-fluxo contínuo, onde <strong>alta disponibilidade</strong> não é um diferencial, mas um requisito básico.
+  Backend-focused Full Stack Developer at <a href="https://onium.com.br/">ONIUM Tecnologia e Sistemas</a><br/>
+  Building reliable software for logistics, enterprise operations and systems integration.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/dev-ronald/">
+    <img src="https://img.shields.io/badge/LinkedIn-Ronald%20Carvalho-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Backend%20Engineering-512BD4?style=for-the-badge" alt="Backend Engineering" />
 </p>
 
 ---
-[<img align="left" height="130px" width="130px" alt="Onium" src="https://github.com/user-attachments/assets/fe6bf38b-7249-46d9-8161-d5e2ce86fe36"/>](https://onium.com.br/)
 
-**Desenvolvedor FullStack** \
-[**Onium**](https://onium.com.br/) • 
-Linguagens & Tecnologias: `C#`, `.NET 6/8`, `Angular`, `Git`, `SqlServer`, `OCI`
+## About me
 
-<br/>
+I'm a software developer focused on the **C# and .NET ecosystem**, with hands-on experience building and maintaining enterprise applications for logistics and port terminal operations.
 
-<p align="center">
-Especialista em ecossistema <strong>.NET</strong>, aplico diariamente conceitos de <strong>Clean Architecture</strong> 
-e <strong>SOLID</strong> para garantir que o código não apenas funcione, mas seja resiliente. 
-Sou responsável pela manutenção de integrações complexas e pela automação de processos de 
-<strong>controle de acesso e gestão de dados</strong>, operando sob rigorosos fluxos de <strong>CI/CD</strong>.
-</p>
+My work involves translating complex business requirements into maintainable software, designing REST APIs, integrating external systems and devices, and improving application reliability through automated testing and continuous integration.
 
-<p align="center">
-<em>Transformando regras de negócio complexas em sistemas eficientes, performáticos e de baixa latência.</em>
-</p>
+- **Backend:** C#, .NET, ASP.NET Core and Entity Framework Core.
+- **Architecture:** Clean Architecture, SOLID and separation of concerns.
+- **Integration:** REST APIs, HTTP, MQTT and hardware integration.
+- **Engineering:** automated testing, CI/CD, code reviews and technical documentation.
 
-<h4 align="center">🛠️ Arquitetura de Tecnologias</h4>
+## Professional experience
 
-<table align="center">
+[<img align="left" height="130" width="130" alt="ONIUM" src="https://github.com/user-attachments/assets/fe6bf38b-7249-46d9-8161-d5e2ce86fe36" />](https://onium.com.br/)
+
+**Full Stack Developer — Backend Focus**  
+[ONIUM Tecnologia e Sistemas](https://onium.com.br/)  
+2026 – Present  
+Logistics, port terminals and enterprise systems.
+
+<br clear="all" />
+
+- Development and maintenance of enterprise software for logistics operations.
+- Design and implementation of REST APIs, business rules and application services.
+- Relational database modeling, persistence and query development with SQL Server.
+- Integration of software with access control devices, LPR cameras and external systems.
+- Implementation of authentication, authorization and automated tests.
+- Collaboration across backend and frontend development using Git and CI/CD workflows.
+
+## Technical stack
+
+<table>
   <tr>
-    <td align="center" width="220">
-      <strong>Front-end</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /><br/>
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Razor-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+    <td width="50%" valign="top">
+      <strong>Backend &amp; APIs</strong><br/><br/>
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+      <img src="https://img.shields.io/badge/.NET_6%20%2F%208-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 6/8" />
+      <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+      <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square" alt="EF Core" />
+      <img src="https://img.shields.io/badge/REST_APIs-334155?style=flat-square" alt="REST APIs" />
+      <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
     </td>
-    <td align="center" width="250">
-      <strong>Database & Cloud</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+    <td width="50%" valign="top">
+      <strong>Architecture &amp; Security</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Clean_Architecture-334155?style=flat-square" alt="Clean Architecture" />
+      <img src="https://img.shields.io/badge/SOLID-334155?style=flat-square" alt="SOLID" />
+      <img src="https://img.shields.io/badge/Dependency_Injection-334155?style=flat-square" alt="Dependency Injection" />
+      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+      <img src="https://img.shields.io/badge/Authorization-334155?style=flat-square" alt="Authorization" />
     </td>
-    <td align="center" width="220">
-      <strong>Back-end & DevTools</strong><br/><br/>
-      <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong>Databases &amp; Cloud</strong><br/><br/>
+      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logoColor=white" alt="SQL Server" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square" alt="Oracle" />
+      <img src="https://img.shields.io/badge/OCI-F80000?style=flat-square" alt="Oracle Cloud Infrastructure" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+    </td>
+    <td valign="top">
+      <strong>Testing &amp; DevOps</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Unit_Testing-334155?style=flat-square" alt="Unit Testing" />
+      <img src="https://img.shields.io/badge/Integration_Testing-334155?style=flat-square" alt="Integration Testing" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/CI%2FCD-334155?style=flat-square" alt="CI/CD" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong>Systems Integration</strong><br/><br/>
+      <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
+      <img src="https://img.shields.io/badge/HTTP-334155?style=flat-square" alt="HTTP" />
+      <img src="https://img.shields.io/badge/IoT-334155?style=flat-square" alt="IoT" />
+      <img src="https://img.shields.io/badge/Hardware_Integration-334155?style=flat-square" alt="Hardware Integration" />
+    </td>
+    <td valign="top">
+      <strong>Frontend</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Razor-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Razor" />
     </td>
   </tr>
 </table>
 
-<br/>
+## Featured project
+
+### ContaFácil — Accounting Management Platform
+
+**Academic capstone project · Approved in December 2026**
+
+A platform designed to centralize information and streamline administrative processes between accounting firms and their clients, reducing reliance on fragmented tools and manual workflows.
+
+- Employee and company management.
+- Vacation management and administrative workflows.
+- REST API with Swagger documentation.
+- JWT authentication and access control.
+- Clean Architecture and relational data persistence.
+
+**Stack:** C# · .NET 8 · ASP.NET Core · EF Core · SQL Server · React · TypeScript
+
+[Explore the project repository](https://github.com/zzRonald/tcc-contafacil)
+
+## Education
+
+**Information Systems — ISULPAR**  
+2023–2026 | Paranaguá, Paraná, Brazil  
+Capstone project successfully defended and approved.
+
+## Engineering interests
+
+- Software architecture and maintainable backend systems.
+- Enterprise integrations and event-driven communication.
+- Application security, reliability and automated testing.
+- Distributed systems and cloud infrastructure.
 
 ---
 
-<h4>🎓 Formação & Aprendizado</h4>
-
-<p>
-Sou estudante de <strong>Sistemas de Informação</strong> pela faculdade
-<strong>Isulpar</strong>, em Paranaguá – PR.
-Especializado em <strong>Backend</strong>, estudo continuamente
-<strong>bancos de dados autônomos</strong>, <strong>segurança em nuvem</strong> e arquitetura de sistemas.
-Estou sempre em busca de novos desafios para elevar a maturidade técnica das soluções que desenvolvo.
+<p align="center">
+  <em>Building software that solves real problems — with architecture, reliability and maintainability in mind.</em>
 </p>
 
-<h4 align="center">📫 Vamos nos conectar</h4>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/dev-ronald/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Ronald%20Carvalho-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40"/>
-  </a>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/dev-ronald/">Let's connect on LinkedIn</a>
+</p>
