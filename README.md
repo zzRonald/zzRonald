@@ -14,6 +14,8 @@
   <img src="https://img.shields.io/badge/Focus-Backend%20Engineering-512BD4?style=for-the-badge" alt="Backend Engineering" />
 </p>
 
+
+
 ---
 
 ## About me
@@ -26,6 +28,12 @@ My work involves translating complex business requirements into maintainable sof
 - **Architecture:** Clean Architecture, SOLID and separation of concerns.
 - **Integration:** REST APIs, HTTP, MQTT and hardware integration.
 - **Engineering:** automated testing, CI/CD, code reviews and technical documentation.
+
+## Education
+
+**Information Systems — ISULPAR**  
+2023–2026 | Paranaguá, Paraná, Brazil  
+Capstone project successfully defended and approved.
 
 ## Professional experience
 
@@ -132,11 +140,6 @@ A platform designed to centralize information and streamline administrative proc
 [Explore the project repository](https://github.com/zzRonald/tcc-contafacil)
 
 
-## Education
-
-**Information Systems — ISULPAR**  
-2023–2026 | Paranaguá, Paraná, Brazil  
-Capstone project successfully defended and approved.
 
 ## Engineering interests
 
