@@ -29,12 +29,13 @@ My work involves translating complex business requirements into maintainable sof
 
 ## Professional experience
 
-[<img align="left" height="130" width="130" alt="ONIUM" src="https://github.com/user-attachments/assets/fe6bf38b-7249-46d9-8161-d5e2ce86fe36" />](https://onium.com.br/)
-
-**Full Stack Developer — Backend Focus**  
-[ONIUM Tecnologia e Sistemas](https://onium.com.br/)  
-2026 – Present  
-Logistics, port terminals and enterprise systems.
+<p align="center">
+  <a href="https://onium.com.br/">
+    <img src="./onium-experience.png"
+         alt="ONIUM - Professional Experience"
+         width="100%" />
+  </a>
+</p>
 
 <br clear="all" />
 
@@ -108,6 +109,14 @@ Logistics, port terminals and enterprise systems.
 
 ### ContaFácil — Accounting Management Platform
 
+<p align="center">
+  <a href="https://github.com/zzRonald/tcc-contafacil">
+    <img src="./contafacil-showcase.png"
+         alt="ContaFácil - Accounting Management Platform"
+         width="100%" />
+  </a>
+</p>
+
 **Academic capstone project · Approved in December 2026**
 
 A platform designed to centralize information and streamline administrative processes between accounting firms and their clients, reducing reliance on fragmented tools and manual workflows.
@@ -121,6 +130,7 @@ A platform designed to centralize information and streamline administrative proc
 **Stack:** C# · .NET 8 · ASP.NET Core · EF Core · SQL Server · React · TypeScript
 
 [Explore the project repository](https://github.com/zzRonald/tcc-contafacil)
+
 
 ## Education
 
